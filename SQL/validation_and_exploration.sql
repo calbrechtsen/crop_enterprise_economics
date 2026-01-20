@@ -1,2 +1,0 @@
-SELECT *
-FROM crop_enterprise_economics
